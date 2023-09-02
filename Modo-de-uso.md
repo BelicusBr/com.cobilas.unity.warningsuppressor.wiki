@@ -1,0 +1,29 @@
+### Global no warning
+O supressor de aviso global é usado para gerar supressão de aviso para todos os assemblies.<br/>
+![](https://github.com/BelicusBr/com.cobilas.unity.warningsuppressor/blob/main/Documentation~/Image/IndividualNoWar.png)<br/>
+Digite CheckID no campo abaixo de 'No War' e termine com ';'.<br/>
+![](https://github.com/BelicusBr/com.cobilas.unity.warningsuppressor/blob/main/Documentation~/Image/UseGlobalNoWar2.png)<br/>
+```
+exp:
+	IDE0017;IDE0018;IDE0019;
+```
+### Individual no warning
+Supressor de aviso local cria supressões especificas para cada montagem.<br/>
+![](https://github.com/BelicusBr/com.cobilas.unity.warningsuppressor/blob/main/Documentation~/Image/IndividualNoWar.png)<br/>
+#### Applay no warning
+Essa opção garante que a supressão local seja aplicada em detrimento da supressão global.
+#### Applay global no warning
+Essa opção aplica a supressão global caso a supressão local não esteja marcada.
+#### No War
+Digite CheckID no campo abaixo de 'No War' e termine com ';'.
+```
+exp:
+	IDE0017;IDE0018;IDE0019;
+exp[Para membros do objeto]:
+	//~F:Para campo
+	//~P:Para propriedade(Incluindo indexadores)
+	//~T:Para tipo(Como class, delegate, enum, interface e struct)
+	//~M:Para método(Incluindo construtores, desconstrutores e operadores)
+	//~E:Para evento
+	IDE0051>~M:NameSpaceTest.ClasseTest.MethodTest;IDE0051>~M:NameSpaceTest.ClasseTest.MethodTest(System.Int32);
+```
